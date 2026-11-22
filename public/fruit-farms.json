@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-11-15T21:23:47.232287+00:00",
+  "scraped_at": "2026-11-22T22:12:33.326781+00:00",
   "sources": [
     "Jalan.net"
   ],
   "source_url": "https://www.jalan.net/kankou/",
-  "total": 2128,
-  "with_coords": 2115,
+  "total": 2130,
+  "with_coords": 2117,
   "spots": [
     {
       "id": "jalan_000000108097",
@@ -367,7 +367,7 @@
     },
     {
       "id": "jalan_000000180358",
-      "name": "愛成ベリー",
+      "name": "愛成ベリー&カフェ",
       "address": "三重県四日市市貝家町作花台2218",
       "fruits": [
         "Strawberry",
@@ -5623,18 +5623,6 @@
       "source": "jalan"
     },
     {
-      "id": "jalan_000000192724",
-      "name": "野口いちご園",
-      "address": "茨城県稲敷郡阿見町実穀1277-6",
-      "fruits": [
-        "Strawberry"
-      ],
-      "url": "https://www.jalan.net/kankou/spt_guide000000192724/",
-      "lat": 36.003006,
-      "lon": 140.195599,
-      "source": "jalan"
-    },
-    {
       "id": "jalan_000000192786",
       "name": "いちご園ラフレーズ",
       "address": "埼玉県越谷市花田1-2-6",
@@ -8940,13 +8928,13 @@
     {
       "id": "jalan_000000203275",
       "name": "上村農園",
-      "address": "静岡県浜松市中央区根洗町455-3",
+      "address": "静岡県浜松市中央区根洗町663",
       "fruits": [
         "Strawberry"
       ],
       "url": "https://www.jalan.net/kankou/spt_guide000000203275/",
-      "lat": 34.799234,
-      "lon": 137.697984,
+      "lat": 34.795441,
+      "lon": 137.695771,
       "source": "jalan"
     },
     {
@@ -14263,7 +14251,7 @@
     },
     {
       "id": "jalan_000000212196",
-      "name": "花祭いちごの谷",
+      "name": "花祭村いちごの谷",
       "address": "佐賀県杵島郡江北町大字山口6815番地",
       "fruits": [
         "Strawberry"
@@ -19020,6 +19008,18 @@
       "source": "jalan"
     },
     {
+      "id": "jalan_000000223246",
+      "name": "いちごきらり みのうヴィレッジ",
+      "address": "福岡県久留米市山本町豊田57-2",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000223246/",
+      "lat": 33.313011,
+      "lon": 130.579183,
+      "source": "jalan"
+    },
+    {
       "id": "jalan_000000223250",
       "name": "和いち遊園",
       "address": "静岡県袋井市浅名1452-1",
@@ -20814,13 +20814,13 @@
     {
       "id": "jalan_000000227311",
       "name": "Lien Ferme(いちご農園)",
-      "address": "岐阜県各務原市前渡東町6-113",
+      "address": "岐阜県各務原市前渡東町6-115",
       "fruits": [
         "Strawberry"
       ],
       "url": "https://www.jalan.net/kankou/spt_guide000000227311/",
-      "lat": 35.386305,
-      "lon": 136.895309,
+      "lat": 35.386065,
+      "lon": 136.895577,
       "source": "jalan"
     },
     {
@@ -20857,6 +20857,18 @@
       "url": "https://www.jalan.net/kankou/spt_guide000000227372/",
       "lat": 35.394131,
       "lon": 139.505805,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_000000227396",
+      "name": "楽田農園",
+      "address": "鳥取県西伯郡大山町末長443-2",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000227396/",
+      "lat": 35.481014,
+      "lon": 133.457542,
       "source": "jalan"
     },
     {
@@ -22383,13 +22395,13 @@
     {
       "id": "jalan_000000231998",
       "name": "Farmer’s Square",
-      "address": "奈良県葛城市大畑331",
+      "address": "奈良県葛城市大畑311",
       "fruits": [
         "Strawberry"
       ],
       "url": "https://www.jalan.net/kankou/spt_guide000000231998/",
-      "lat": 34.502464,
-      "lon": 135.713609,
+      "lat": 34.502155,
+      "lon": 135.714517,
       "source": "jalan"
     },
     {
@@ -22424,8 +22436,20 @@
         "Strawberry"
       ],
       "url": "https://www.jalan.net/kankou/spt_guide000000232040/",
-      "lat": 33.248691,
-      "lon": 130.432706,
+      "lat": 33.249029,
+      "lon": 130.432767,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_000000232076",
+      "name": "hanayagi strawberry farm 郡山",
+      "address": "奈良県大和郡山市杉町116-1",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000232076/",
+      "lat": 34.631438,
+      "lon": 135.785182,
       "source": "jalan"
     },
     {
