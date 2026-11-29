@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-11-22T22:12:33.326781+00:00",
+  "scraped_at": "2026-11-29T22:56:17.815151+00:00",
   "sources": [
     "Jalan.net"
   ],
   "source_url": "https://www.jalan.net/kankou/",
-  "total": 2130,
-  "with_coords": 2117,
+  "total": 2134,
+  "with_coords": 2121,
   "spots": [
     {
       "id": "jalan_000000108097",
@@ -13552,6 +13552,18 @@
       "source": "jalan"
     },
     {
+      "id": "jalan_000000211370",
+      "name": "観光苺　山城園　3番",
+      "address": "山梨県甲府市下今井町178",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000211370/",
+      "lat": 35.607679,
+      "lon": 138.580041,
+      "source": "jalan"
+    },
+    {
       "id": "jalan_000000211376",
       "name": "丸山いちご園",
       "address": "群馬県太田市新野町124-2",
@@ -21905,6 +21917,18 @@
       "source": "jalan"
     },
     {
+      "id": "jalan_000000230460",
+      "name": "IZU ARTH FARM",
+      "address": "静岡県伊豆の国市南江間1332-1",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000230460/",
+      "lat": 35.051463,
+      "lon": 138.921414,
+      "source": "jalan"
+    },
+    {
       "id": "jalan_000000230472",
       "name": "K-FARMいちごハウス",
       "address": "千葉県鎌ケ谷市中沢459",
@@ -21955,13 +21979,13 @@
     {
       "id": "jalan_000000230596",
       "name": "いちご狩り陽気屋",
-      "address": "大阪府堺市中区辻之1027",
+      "address": "大阪府堺市中区辻之1155",
       "fruits": [
         "Strawberry"
       ],
       "url": "https://www.jalan.net/kankou/spt_guide000000230596/",
-      "lat": 34.511989,
-      "lon": 135.513498,
+      "lat": 34.513201,
+      "lon": 135.513196,
       "source": "jalan"
     },
     {
@@ -22450,6 +22474,30 @@
       "url": "https://www.jalan.net/kankou/spt_guide000000232076/",
       "lat": 34.631438,
       "lon": 135.785182,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_000000232084",
+      "name": "FACT WORKS",
+      "address": "栃木県大田原市薄葉1209",
+      "fruits": [
+        "Blueberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000232084/",
+      "lat": 36.836494,
+      "lon": 139.95956,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_000000232126",
+      "name": "のぐちいちご園",
+      "address": "茨城県稲敷郡阿見町実穀1277-6",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000232126/",
+      "lat": 36.003,
+      "lon": 140.195587,
       "source": "jalan"
     },
     {
@@ -24254,8 +24302,8 @@
         "Strawberry"
       ],
       "url": "https://www.jalan.net/kankou/spt_20386cb3512011621/",
-      "lat": 35.653818,
-      "lon": 137.925032,
+      "lat": 35.653823,
+      "lon": 137.925354,
       "source": "jalan"
     },
     {
@@ -24712,18 +24760,6 @@
       "url": "https://www.jalan.net/kankou/spt_22206aa6712080974/",
       "lat": 35.130755,
       "lon": 138.945202,
-      "source": "jalan"
-    },
-    {
-      "id": "jalan_22215ca3370050704",
-      "name": "御殿場高原時之栖",
-      "address": "静岡県御殿場市神山７１９",
-      "fruits": [
-        "Strawberry"
-      ],
-      "url": "https://www.jalan.net/kankou/spt_22215ca3370050704/",
-      "lat": 35.236959,
-      "lon": 138.925508,
       "source": "jalan"
     },
     {
@@ -25573,6 +25609,18 @@
       "url": "https://www.jalan.net/kankou/spt_38210aa6712076256/",
       "lat": 33.681354,
       "lon": 132.666607,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_38354cb3512012575",
+      "name": "大心みかん農園",
+      "address": "愛媛県今治市大三島町宮浦3324番地2",
+      "fruits": [
+        "Mandarin Orange"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_38354cb3512012575/",
+      "lat": 34.248777,
+      "lon": 133.004094,
       "source": "jalan"
     },
     {
