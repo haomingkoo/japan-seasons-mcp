@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-11-29T22:56:17.815151+00:00",
+  "scraped_at": "2026-12-06T22:59:28.760907+00:00",
   "sources": [
     "Jalan.net"
   ],
   "source_url": "https://www.jalan.net/kankou/",
-  "total": 2134,
-  "with_coords": 2121,
+  "total": 2136,
+  "with_coords": 2123,
   "spots": [
     {
       "id": "jalan_000000108097",
@@ -2215,7 +2215,7 @@
     },
     {
       "id": "jalan_000000186689",
-      "name": "いちごの山内屋",
+      "name": "山内屋(久能山石垣いちご)",
       "address": "静岡県静岡市駿河区根古屋404-1-2",
       "fruits": [
         "Strawberry"
@@ -17150,18 +17150,6 @@
       "source": "jalan"
     },
     {
-      "id": "jalan_000000217761",
-      "name": "58ロハスファーム　ブルーベリー狩り",
-      "address": "栃木県矢板市安沢字打越2180番地1",
-      "fruits": [
-        "Blueberry"
-      ],
-      "url": "https://www.jalan.net/kankou/spt_guide000000217761/",
-      "lat": 36.774677,
-      "lon": 139.978566,
-      "source": "jalan"
-    },
-    {
       "id": "jalan_000000217762",
       "name": "豊かな実り農縁 ブルーベリーlov.",
       "address": "長野県松本市和田",
@@ -19815,6 +19803,18 @@
       "source": "jalan"
     },
     {
+      "id": "jalan_000000224344",
+      "name": "鹿丸農園",
+      "address": "山口県防府市台道2318-1",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000224344/",
+      "lat": 34.059602,
+      "lon": 131.500279,
+      "source": "jalan"
+    },
+    {
       "id": "jalan_000000224500",
       "name": "東和ブルーベリー研究農園",
       "address": "福島県二本松市針道字佐勢ノ宮158-1",
@@ -22073,6 +22073,18 @@
       "source": "jalan"
     },
     {
+      "id": "jalan_000000230898",
+      "name": "ニシウエ青果園",
+      "address": "岐阜県高山市丹生川町坊方1176-1",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000230898/",
+      "lat": 36.169064,
+      "lon": 137.324475,
+      "source": "jalan"
+    },
+    {
       "id": "jalan_000000230945",
       "name": "みやぞのファーム",
       "address": "宮崎県えびの市大字原田",
@@ -22486,6 +22498,18 @@
       "url": "https://www.jalan.net/kankou/spt_guide000000232084/",
       "lat": 36.836494,
       "lon": 139.95956,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_000000232085",
+      "name": "スイパラ農園(にいぼり農園)",
+      "address": "茨城県鉾田市鳥栖1280",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000232085/",
+      "lat": 36.185702,
+      "lon": 140.460747,
       "source": "jalan"
     },
     {
