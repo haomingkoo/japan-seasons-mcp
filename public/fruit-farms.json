@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-06T22:59:28.760907+00:00",
+  "scraped_at": "2026-12-14T06:50:37.479084+00:00",
   "sources": [
     "Jalan.net"
   ],
   "source_url": "https://www.jalan.net/kankou/",
-  "total": 2136,
-  "with_coords": 2123,
+  "total": 2137,
+  "with_coords": 2124,
   "spots": [
     {
       "id": "jalan_000000108097",
@@ -15346,7 +15346,7 @@
     },
     {
       "id": "jalan_000000214471",
-      "name": "那須みやびの里 フルーツパーク森の風",
+      "name": "フルーツパーク森の風",
       "address": "栃木県那須郡那須町高久丙1179-2",
       "fruits": [
         "Strawberry"
@@ -18901,7 +18901,7 @@
     },
     {
       "id": "jalan_000000222846",
-      "name": "いちごpaletteひたちなか",
+      "name": "いちごパレットひたちなか",
       "address": "茨城県ひたちなか市部田野128",
       "fruits": [
         "Strawberry"
@@ -21317,7 +21317,7 @@
     },
     {
       "id": "jalan_000000229166",
-      "name": "UluuGardensSAGA",
+      "name": "UluuGardensSaga",
       "address": "佐賀県三養基郡みやき町江口字西大島7079",
       "fruits": [
         "Strawberry"
@@ -22462,6 +22462,18 @@
       "url": "https://www.jalan.net/kankou/spt_guide000000232009/",
       "lat": 34.939004,
       "lon": 135.497093,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_000000232039",
+      "name": "ロココファーム",
+      "address": "神奈川県茅ケ崎市中島913",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000232039/",
+      "lat": 35.327972,
+      "lon": 139.373344,
       "source": "jalan"
     },
     {
