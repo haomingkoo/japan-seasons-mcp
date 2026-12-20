@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-14T06:50:37.479084+00:00",
+  "scraped_at": "2026-12-20T20:21:51.745425+00:00",
   "sources": [
     "Jalan.net"
   ],
   "source_url": "https://www.jalan.net/kankou/",
-  "total": 2137,
-  "with_coords": 2124,
+  "total": 2139,
+  "with_coords": 2126,
   "spots": [
     {
       "id": "jalan_000000108097",
@@ -17568,6 +17568,18 @@
       "source": "jalan"
     },
     {
+      "id": "jalan_000000219124",
+      "name": "大附園",
+      "address": "埼玉県比企郡ときがわ町大附380番地",
+      "fruits": [
+        "Mandarin Orange"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000219124/",
+      "lat": 35.987866,
+      "lon": 139.25685,
+      "source": "jalan"
+    },
+    {
       "id": "jalan_000000219146",
       "name": "東温ゆめいちご",
       "address": "愛媛県東温市樋口",
@@ -22534,6 +22546,18 @@
       "url": "https://www.jalan.net/kankou/spt_guide000000232126/",
       "lat": 36.003,
       "lon": 140.195587,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_000000232176",
+      "name": "Fruits Garden Kagawa",
+      "address": "広島県福山市瀬戸町長和字深水1-5-3",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000232176/",
+      "lat": 34.482585,
+      "lon": 133.32876,
       "source": "jalan"
     },
     {
