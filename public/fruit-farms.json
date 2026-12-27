@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-20T20:21:51.745425+00:00",
+  "scraped_at": "2026-12-27T21:09:42.490008+00:00",
   "sources": [
     "Jalan.net"
   ],
   "source_url": "https://www.jalan.net/kankou/",
-  "total": 2139,
-  "with_coords": 2126,
+  "total": 2140,
+  "with_coords": 2127,
   "spots": [
     {
       "id": "jalan_000000108097",
@@ -820,18 +820,6 @@
       "url": "https://www.jalan.net/kankou/spt_guide000000181903/",
       "lat": 37.133631,
       "lon": 140.375708,
-      "source": "jalan"
-    },
-    {
-      "id": "jalan_000000181937",
-      "name": "貴志川観光いちご狩り協会",
-      "address": "和歌山県紀の川市貴志川町神戸238",
-      "fruits": [
-        "Strawberry"
-      ],
-      "url": "https://www.jalan.net/kankou/spt_guide000000181937/",
-      "lat": 34.216277,
-      "lon": 135.316332,
       "source": "jalan"
     },
     {
@@ -9219,7 +9207,7 @@
     },
     {
       "id": "jalan_000000204838",
-      "name": "みまきいちご園",
+      "name": "みまきいちごパーク",
       "address": "京都府久世郡久御山町中島向野23",
       "fruits": [
         "Strawberry"
@@ -14106,7 +14094,7 @@
     {
       "id": "jalan_000000212105",
       "name": "井農園",
-      "address": "兵庫県神崎郡福崎町東田原462",
+      "address": "兵庫県神崎郡福崎町東田原",
       "fruits": [
         "Strawberry"
       ],
@@ -22147,7 +22135,7 @@
     {
       "id": "jalan_000000231013",
       "name": "グローアップファーム",
-      "address": "大阪府茨木市西福井",
+      "address": "大阪府茨木市西福井4丁目239番地",
       "fruits": [
         "Strawberry"
       ],
@@ -22558,6 +22546,18 @@
       "url": "https://www.jalan.net/kankou/spt_guide000000232176/",
       "lat": 34.482585,
       "lon": 133.32876,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_000000232224",
+      "name": "POA",
+      "address": "三重県度会郡玉城町小社曽根",
+      "fruits": [
+        "Strawberry"
+      ],
+      "url": "https://www.jalan.net/kankou/spt_guide000000232224/",
+      "lat": 34.480705,
+      "lon": 136.647158,
       "source": "jalan"
     },
     {
@@ -24961,7 +24961,8 @@
       "name": "ジョイフルファーム 鵜の池",
       "address": "愛知県知多郡美浜町大字上野間字中新田10",
       "fruits": [
-        "Strawberry"
+        "Strawberry",
+        "Mandarin Orange"
       ],
       "url": "https://www.jalan.net/kankou/spt_23446cb3510079143/",
       "lat": 34.800854,
@@ -25266,6 +25267,16 @@
       "url": "https://www.jalan.net/kankou/spt_28646cb3510141013/",
       "lat": 35.213617,
       "lon": 135.14244,
+      "source": "jalan"
+    },
+    {
+      "id": "jalan_28703ah3330152083",
+      "name": "淡路ファームパーク　イングランドの丘",
+      "address": "兵庫県南あわじ市八木養宜上1402",
+      "fruits": [],
+      "url": "https://www.jalan.net/kankou/spt_28703ah3330152083/",
+      "lat": 34.30754,
+      "lon": 134.799846,
       "source": "jalan"
     },
     {
